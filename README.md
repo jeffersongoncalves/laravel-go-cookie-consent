@@ -2,6 +2,10 @@
 
 # Laravel Go Cookie Consent
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-cookie-consent?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-cookie-consent/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-cookie-consent/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-cookie-consent/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-cookie-consent?style=flat-square)](LICENSE.md)
+
 Cookie consent banner for [Laravel for Go](https://go.laravel.com), configured from the database: a simple allow/deny banner ([cookieconsent](https://github.com/osano/cookieconsent)) or per-category preferences ([vanilla-cookieconsent](https://github.com/orestbida/cookieconsent)), Google Consent Mode v2, script blocking per category, Global Privacy Control, privacy ledger recording and a cookie policy table.
 
 The settings are stored with [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), in the same rows as the PHP package (group `cookie_consent`).
